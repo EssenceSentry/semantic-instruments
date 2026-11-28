@@ -8,7 +8,7 @@
 
 **Understand how an item moves from an embedding to a review queue.** Semantic Instruments links five interactive tools so you can inspect neighbors, change a scoring rule, compare rankings, and explore sampling uncertainty without losing the item you started with.
 
-**[Open the interactive lab →](https://essencesentry.github.io/semantic-instruments/)** · [Five-minute case study](docs/review-budget.md) · [Bring a dataset](#bring-another-dataset)
+**[Which 100 videos should I review?](docs/review-budget.md)** · [Compare the rankings](https://essencesentry.github.io/semantic-instruments/#rank) · [Bring a dataset](#bring-another-dataset)
 
 - **Follow the same evidence across views.** Stable record identities connect geometry, model transformations, evidence summaries, rankings, and audits.
 - **Test a mathematical idea directly.** Change a feature, query contribution, or rank combination and inspect the computed effect.

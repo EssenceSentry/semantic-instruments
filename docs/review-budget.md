@@ -2,6 +2,10 @@
 
 A reviewer can inspect 100 videos for the weapons-content label. The available scores are an image-only model and a model that combines image and text. I would start with the combined ranking if the job is to find the most labeled positives in those 100 slots. If the job is to discover channels, I would ask for a different evaluation.
 
+## My contribution
+
+I designed the fixed-budget comparison around two distinct review objectives, finding positive videos and covering more channels. I implemented the reproducible top-k comparison using the lab's deterministic ranking code, then used the paired scores and labels to measure yield, queue overlap, and channel coverage.
+
 ## Spend the same review budget
 
 The comparison uses all 2,875 labeled videos in the bundled channel-grouped development holdout. Each video has both scores and one binary evaluation label. Of these videos, 1,776 have a positive label. Sort each score independently and take the first *k*. Each cell below is a count of labeled positives.
