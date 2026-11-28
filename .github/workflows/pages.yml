@@ -39,6 +39,9 @@ jobs:
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
 
       - name: Install dependencies
+        env:
+          # The browser build uses WASM/WebGPU; CI needs no native CUDA provider.
+          ONNXRUNTIME_NODE_INSTALL_CUDA: skip
         run: npm ci
 
       - name: Run tests
