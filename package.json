@@ -17,7 +17,7 @@
     "verify:ui": "node scripts/qa-scene-ui.mjs"
   },
   "dependencies": {
-    "@huggingface/transformers": "^3.8.1",
+    "@huggingface/transformers": "^4.3.2",
     "@tensorflow/tfjs-backend-wasm": "^4.22.0",
     "@tensorflow/tfjs-core": "^4.22.0",
     "d3": "^7.9.0",
